@@ -72,7 +72,7 @@ ngrok is a unified application delivery network for developers, providing secure
 
 Everything profiled for ngrok is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ngrok/](https://apis.io/providers/ngrok/)** — or go straight to one of the APIs or properties below.
 
-### APIs (24)
+### APIs (77)
 
 - [ngrok Abuse Reports API](https://apis.io/apis/ngrok/ngrok-abuse-reports-api/) — Abuse Reports allow you to submit reports of abusive endpoints.
 - [ngrok Agent Ingresses API](https://apis.io/apis/ngrok/ngrok-agent-ingresses-api/) — Agent Ingresses are the addresses ngrok agents connect to.
@@ -98,6 +98,59 @@ Everything profiled for ngrok is published on APIs.io rather than in this reposi
 - [ngrok TLS Certificates API](https://apis.io/apis/ngrok/ngrok-tls-certificates-api/) — TLS Certificates are x509 certificate/key pairs used to terminate TLS traffic.
 - [ngrok Tunnel Sessions API](https://apis.io/apis/ngrok/ngrok-tunnel-sessions-api/) — Tunnel Sessions represent running ngrok agent connections.
 - [ngrok Tunnels API](https://apis.io/apis/ngrok/ngrok-tunnels-api/) — Tunnels represent individual tunnels within a tunnel session.
+- [ngrok Agent Ingresses API](https://apis.io/apis/ngrok/ngrok-agentingresses-api/) — The AgentIngresses API from ngrok, for agentingresses.
+- [ngrok Application Sessions API](https://apis.io/apis/ngrok/ngrok-applicationsessions-api/) — The ApplicationSessions API from ngrok, for applicationsessions.
+- [ngrok Application Users API](https://apis.io/apis/ngrok/ngrok-applicationusers-api/) — The ApplicationUsers API from ngrok, for applicationusers.
+- [ngrok Bot Users API](https://apis.io/apis/ngrok/ngrok-botusers-api/) — The BotUsers API from ngrok, for botusers.
+- [ngrok Certificate Authorities API](https://apis.io/apis/ngrok/ngrok-certificateauthorities-api/) — The CertificateAuthorities API from ngrok, for certificateauthorities.
+- [ngrok Edge Route Backend Module API](https://apis.io/apis/ngrok/ngrok-edgeroutebackendmodule-api/) — The EdgeRouteBackendModule API from ngrok, for edgeroutebackendmodule.
+- [ngrok Edge Route Circuit Breaker Module API](https://apis.io/apis/ngrok/ngrok-edgeroutecircuitbreakermodule-api/) — The EdgeRouteCircuitBreakerModule API from ngrok, for edgeroutecircuitbreakermodule.
+- [ngrok Edge Route Compression Module API](https://apis.io/apis/ngrok/ngrok-edgeroutecompressionmodule-api/) — The EdgeRouteCompressionModule API from ngrok, for edgeroutecompressionmodule.
+- [ngrok Edge Route IP Restriction Module API](https://apis.io/apis/ngrok/ngrok-edgerouteiprestrictionmodule-api/) — The EdgeRouteIPRestrictionModule API from ngrok, for edgerouteiprestrictionmodule.
+- [ngrok Edge Route O Auth Module API](https://apis.io/apis/ngrok/ngrok-edgerouteoauthmodule-api/) — The EdgeRouteOAuthModule API from ngrok, for edgerouteoauthmodule.
+- [ngrok Edge Route OIDC Module API](https://apis.io/apis/ngrok/ngrok-edgerouteoidcmodule-api/) — The EdgeRouteOIDCModule API from ngrok, for edgerouteoidcmodule.
+- [ngrok Edge Route Request Headers Module API](https://apis.io/apis/ngrok/ngrok-edgerouterequestheadersmodule-api/) — The EdgeRouteRequestHeadersModule API from ngrok, for edgerouterequestheadersmodule.
+- [ngrok Edge Route Response Headers Module API](https://apis.io/apis/ngrok/ngrok-edgerouteresponseheadersmodule-api/) — The EdgeRouteResponseHeadersModule API from ngrok, for edgerouteresponseheadersmodule.
+- [ngrok Edge Route SAML Module API](https://apis.io/apis/ngrok/ngrok-edgeroutesamlmodule-api/) — The EdgeRouteSAMLModule API from ngrok, for edgeroutesamlmodule.
+- [ngrok Edge Route Traffic Policy Module API](https://apis.io/apis/ngrok/ngrok-edgeroutetrafficpolicymodule-api/) — The EdgeRouteTrafficPolicyModule API from ngrok, for edgeroutetrafficpolicymodule.
+- [ngrok Edge Route User Agent Filter Module API](https://apis.io/apis/ngrok/ngrok-edgerouteuseragentfiltermodule-api/) — The EdgeRouteUserAgentFilterModule API from ngrok, for edgerouteuseragentfiltermodule.
+- [ngrok Edge Route Webhook Verification Module API](https://apis.io/apis/ngrok/ngrok-edgeroutewebhookverificationmodule-api/) — The EdgeRouteWebhookVerificationModule API from ngrok, for edgeroutewebhookverificationmodule.
+- [ngrok Edge Route Websocket TCP Converter Module API](https://apis.io/apis/ngrok/ngrok-edgeroutewebsockettcpconvertermodule-api/) — The EdgeRouteWebsocketTCPConverterModule API from ngrok, for edgeroutewebsockettcpconvertermodule.
+- [ngrok Edges HTTPS API](https://apis.io/apis/ngrok/ngrok-edgeshttps-api/) — The EdgesHTTPS API from ngrok, for edgeshttps.
+- [ngrok Edges HTTPS Routes API](https://apis.io/apis/ngrok/ngrok-edgeshttpsroutes-api/) — The EdgesHTTPSRoutes API from ngrok, for edgeshttpsroutes.
+- [ngrok Edges TCP API](https://apis.io/apis/ngrok/ngrok-edgestcp-api/) — The EdgesTCP API from ngrok, for edgestcp.
+- [ngrok Edges TLS API](https://apis.io/apis/ngrok/ngrok-edgestls-api/) — The EdgesTLS API from ngrok, for edgestls.
+- [ngrok Event Destinations API](https://apis.io/apis/ngrok/ngrok-eventdestinations-api/) — The EventDestinations API from ngrok, for eventdestinations.
+- [ngrok Failover Backends API](https://apis.io/apis/ngrok/ngrok-failoverbackends-api/) — The FailoverBackends API from ngrok, for failoverbackends.
+- [ngrok HTTP Response Backends API](https://apis.io/apis/ngrok/ngrok-httpresponsebackends-api/) — The HTTPResponseBackends API from ngrok, for httpresponsebackends.
+- [ngrok HTTPS Edge Mutual TLS Module API](https://apis.io/apis/ngrok/ngrok-httpsedgemutualtlsmodule-api/) — The HTTPSEdgeMutualTLSModule API from ngrok, for httpsedgemutualtlsmodule.
+- [ngrok HTTPS Edge TLS Termination Module API](https://apis.io/apis/ngrok/ngrok-httpsedgetlsterminationmodule-api/) — The HTTPSEdgeTLSTerminationModule API from ngrok, for httpsedgetlsterminationmodule.
+- [ngrok IP Policies API](https://apis.io/apis/ngrok/ngrok-ippolicies-api/) — The IPPolicies API from ngrok, for ippolicies.
+- [ngrok IP Policy Rules API](https://apis.io/apis/ngrok/ngrok-ippolicyrules-api/) — The IPPolicyRules API from ngrok, for ippolicyrules.
+- [ngrok IP Restrictions API](https://apis.io/apis/ngrok/ngrok-iprestrictions-api/) — The IPRestrictions API from ngrok, for iprestrictions.
+- [ngrok Reserved Addrs API](https://apis.io/apis/ngrok/ngrok-reservedaddrs-api/) — The ReservedAddrs API from ngrok, for reservedaddrs.
+- [ngrok Secrets API](https://apis.io/apis/ngrok/ngrok-secrets-api/) — The Secrets API from ngrok, for secrets.
+- [ngrok Service Users API](https://apis.io/apis/ngrok/ngrok-serviceusers-api/) — The ServiceUsers API from ngrok, for serviceusers.
+- [ngrok SSH Certificate Authorities API](https://apis.io/apis/ngrok/ngrok-sshcertificateauthorities-api/) — The SSHCertificateAuthorities API from ngrok, for sshcertificateauthorities.
+- [ngrok SSH Credentials API](https://apis.io/apis/ngrok/ngrok-sshcredentials-api/) — The SSHCredentials API from ngrok, for sshcredentials.
+- [ngrok SSH Host Certificates API](https://apis.io/apis/ngrok/ngrok-sshhostcertificates-api/) — The SSHHostCertificates API from ngrok, for sshhostcertificates.
+- [ngrok SSH User Certificates API](https://apis.io/apis/ngrok/ngrok-sshusercertificates-api/) — The SSHUserCertificates API from ngrok, for sshusercertificates.
+- [ngrok Static Backends API](https://apis.io/apis/ngrok/ngrok-staticbackends-api/) — The StaticBackends API from ngrok, for staticbackends.
+- [ngrok TCP Edge Backend Module API](https://apis.io/apis/ngrok/ngrok-tcpedgebackendmodule-api/) — The TCPEdgeBackendModule API from ngrok, for tcpedgebackendmodule.
+- [ngrok TCP Edge IP Restriction Module API](https://apis.io/apis/ngrok/ngrok-tcpedgeiprestrictionmodule-api/) — The TCPEdgeIPRestrictionModule API from ngrok, for tcpedgeiprestrictionmodule.
+- [ngrok TCP Edge Traffic Policy Module API](https://apis.io/apis/ngrok/ngrok-tcpedgetrafficpolicymodule-api/) — The TCPEdgeTrafficPolicyModule API from ngrok, for tcpedgetrafficpolicymodule.
+- [ngrok TLS Certificates API](https://apis.io/apis/ngrok/ngrok-tlscertificates-api/) — The TLSCertificates API from ngrok, for tlscertificates.
+- [ngrok TLS Edge Backend Module API](https://apis.io/apis/ngrok/ngrok-tlsedgebackendmodule-api/) — The TLSEdgeBackendModule API from ngrok, for tlsedgebackendmodule.
+- [ngrok TLS Edge IP Restriction Module API](https://apis.io/apis/ngrok/ngrok-tlsedgeiprestrictionmodule-api/) — The TLSEdgeIPRestrictionModule API from ngrok, for tlsedgeiprestrictionmodule.
+- [ngrok TLS Edge Mutual TLS Module API](https://apis.io/apis/ngrok/ngrok-tlsedgemutualtlsmodule-api/) — The TLSEdgeMutualTLSModule API from ngrok, for tlsedgemutualtlsmodule.
+- [ngrok TLS Edge TLS Termination Module API](https://apis.io/apis/ngrok/ngrok-tlsedgetlsterminationmodule-api/) — The TLSEdgeTLSTerminationModule API from ngrok, for tlsedgetlsterminationmodule.
+- [ngrok TLS Edge Traffic Policy Module API](https://apis.io/apis/ngrok/ngrok-tlsedgetrafficpolicymodule-api/) — The TLSEdgeTrafficPolicyModule API from ngrok, for tlsedgetrafficpolicymodule.
+- [ngrok Tunnel Group Backends API](https://apis.io/apis/ngrok/ngrok-tunnelgroupbackends-api/) — The TunnelGroupBackends API from ngrok, for tunnelgroupbackends.
+- [ngrok Tunnel Sessions API](https://apis.io/apis/ngrok/ngrok-tunnelsessions-api/) — The TunnelSessions API from ngrok, for tunnelsessions.
+- [ngrok Vaults API](https://apis.io/apis/ngrok/ngrok-vaults-api/) — The Vaults API from ngrok, for vaults.
+- [ngrok Weighted Backends API](https://apis.io/apis/ngrok/ngrok-weightedbackends-api/) — The WeightedBackends API from ngrok, for weightedbackends.
+- [ngrok Event Sources API](https://apis.io/apis/ngrok/ngrok-event-sources-api/) — The Event Sources API from ngrok, for event sources.
+- [ngrok Personal Access Tokens API](https://apis.io/apis/ngrok/ngrok-personal-access-tokens-api/) — The Personal Access Tokens API from ngrok, for personal access tokens.
 
 ### Published properties
 
@@ -119,7 +172,7 @@ Agent skills built on the API.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ngrok Agentic Access](https://apis.io/agentic-access/ngrok/ngrok-agentic-access/)
+- [ngrok Agentic Access](https://apis.io/agentic-access/ngrok/ngrok-agentic-access/)
 
 #### JSON Schema (12)
 
@@ -175,38 +228,69 @@ Postman and Open Collection request collections.
 - [Ngrok Abuse Reports Tunnels API](https://apis.io/collections/ngrok/open-ngrok-tunnels-api/)
 - …and 24 more published on APIs.io
 
-#### Governance rules (1)
+#### Overlays (24)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [ngrok Abuse Reports Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-abuse-reports-api-phrasing-overlay/)
+- [ngrok Agent Ingresses Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-agent-ingresses-api-phrasing-overlay/)
+- [ngrok Api Keys Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-api-keys-api-phrasing-overlay/)
+- [ngrok Backends Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-backends-api-phrasing-overlay/)
+- [ngrok Certificate Authorities Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-certificate-authorities-api-phrasing-overlay/)
+- [ngrok Credentials Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-credentials-api-phrasing-overlay/)
+- [ngrok Edges Https Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-edges-https-api-phrasing-overlay/)
+- [ngrok Edges Tcp Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-edges-tcp-api-phrasing-overlay/)
+- [ngrok Edges Tls Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-edges-tls-api-phrasing-overlay/)
+- [ngrok Endpoints Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-endpoints-api-phrasing-overlay/)
+- [ngrok Event Destinations Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-event-destinations-api-phrasing-overlay/)
+- [ngrok Event Subscriptions Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-event-subscriptions-api-phrasing-overlay/)
+- [ngrok Ip Policies Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ip-policies-api-phrasing-overlay/)
+- [ngrok Ip Policy Rules Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ip-policy-rules-api-phrasing-overlay/)
+- [ngrok Ip Restrictions Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ip-restrictions-api-phrasing-overlay/)
+- [ngrok Reserved Addresses Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-reserved-addresses-api-phrasing-overlay/)
+- [ngrok Reserved Domains Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-reserved-domains-api-phrasing-overlay/)
+- [ngrok Ssh Certificate Authorities Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ssh-certificate-authorities-api-phrasing-overlay/)
+- [ngrok Ssh Credentials Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ssh-credentials-api-phrasing-overlay/)
+- [ngrok Ssh Host Certificates Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ssh-host-certificates-api-phrasing-overlay/)
+- [ngrok Ssh User Certificates Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-ssh-user-certificates-api-phrasing-overlay/)
+- [ngrok Tls Certificates Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-tls-certificates-api-phrasing-overlay/)
+- [ngrok Tunnel Sessions Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-tunnel-sessions-api-phrasing-overlay/)
+- [ngrok Tunnels Api Phrasing Overlay](https://apis.io/overlays/ngrok/ngrok-tunnels-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [ngrok — jsonschema rules](https://apis.io/rules/ngrok/ngrok-jsonschema-spectral-rules/)
+- [ngrok API Rules](https://apis.io/rules/ngrok/ngrok-rules/)
 
 #### Security (4)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ngrok Authentication](https://apis.io/security/ngrok/ngrok-authentication/)
-- [Ngrok Domain Security](https://apis.io/security/ngrok/ngrok-domain-security/)
-- [Ngrok Trust Center](https://apis.io/security/ngrok/ngrok-trust-center/)
-- [Ngrok Vulnerability Disclosure](https://apis.io/security/ngrok/ngrok-vulnerability-disclosure/)
+- [ngrok Authentication](https://apis.io/security/ngrok/ngrok-authentication/)
+- [ngrok Domain Security](https://apis.io/security/ngrok/ngrok-domain-security/)
+- [ngrok Trust Center](https://apis.io/security/ngrok/ngrok-trust-center/)
+- [ngrok Vulnerability Disclosure](https://apis.io/security/ngrok/ngrok-vulnerability-disclosure/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Ngrok Plans Pricing](https://apis.io/plans/ngrok/ngrok-plans-pricing/)
+- [ngrok Plans Pricing](https://apis.io/plans/ngrok/ngrok-plans-pricing/)
+- [ngrok Price Estimates](https://apis.io/plans/ngrok/ngrok-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ngrok Rate Limits](https://apis.io/rate-limits/ngrok/ngrok-rate-limits/)
+- [ngrok Rate Limits](https://apis.io/rate-limits/ngrok/ngrok-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ngrok Finops](https://apis.io/finops/ngrok/ngrok-finops/)
+- [ngrok Finops](https://apis.io/finops/ngrok/ngrok-finops/)
 
 ## Where to find this API
 
@@ -218,25 +302,29 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://ngrok.com/docs/api)
 - [Pricing](https://ngrok.com/pricing)
 - [Support](https://ngrok.com/support)
-- [Changelog](https://ngrok.com/docs/changelog)
+- [Changelog](https://ngrok.com/changelog)
 - [Blog](https://ngrok.com/blog)
+- [Security](https://ngrok.com/security)
+- [Compliance](https://trust.ngrok.com/)
+- [Terms of service](https://ngrok.com/tos)
+- [Privacy policy](https://ngrok.com/privacy)
 - [GitHub](https://github.com/ngrok)
 - [Status](https://status.ngrok.com)
 
 ## API Evangelist rating
 
-**Kin Score 46.8** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 52.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 64.0 |
+| Contract quality | 71.7 |
 | Contract governance | 9.8 |
-| Operational transparency | 36.8 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 71.9 |
-| Access clarity | 26.3 |
+| Access clarity | 48.9 |
 
-**Agent readiness 31.3** — agent-ready
+**Agent readiness 50.2** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -244,7 +332,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
@@ -252,15 +340,20 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | full |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.5** — Horizontal (data, software, accessibility, platform)
 
