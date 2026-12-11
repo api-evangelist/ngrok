@@ -174,7 +174,7 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ngrok Agentic Access](https://apis.io/agentic-access/ngrok/ngrok-agentic-access/)
 
-#### JSON Schema (12)
+#### JSON Schema (160)
 
 The data models the API reads and writes.
 
@@ -183,13 +183,27 @@ The data models the API reads and writes.
 - [ngrok Event Subscription](https://apis.io/schemas/ngrok/event-subscription/)
 - [ngrok HTTPS Edge](https://apis.io/schemas/ngrok/https-edge/)
 - [ngrok IP Policy](https://apis.io/schemas/ngrok/ip-policy/)
-- [ngrok Reserved Address](https://apis.io/schemas/ngrok/reserved-addr/)
-- [ngrok Reserved Domain](https://apis.io/schemas/ngrok/reserved-domain/)
-- [ngrok TCP Edge](https://apis.io/schemas/ngrok/tcp-edge/)
-- [ngrok TLS Certificate](https://apis.io/schemas/ngrok/tls-certificate/)
-- [ngrok TLS Edge](https://apis.io/schemas/ngrok/tls-edge/)
-- [ngrok Tunnel](https://apis.io/schemas/ngrok/tunnel/)
-- [ngrok Tunnel Session](https://apis.io/schemas/ngrok/tunnel-session/)
+- [AgentIngress](https://apis.io/schemas/ngrok/ngrok-agent-ingress/)
+- [AgentIngressCreate](https://apis.io/schemas/ngrok/ngrok-agent-ingress-create/)
+- [AgentIngressList](https://apis.io/schemas/ngrok/ngrok-agent-ingress-list/)
+- [AgentIngressUpdate](https://apis.io/schemas/ngrok/ngrok-agent-ingress-update/)
+- [ApplicationSession](https://apis.io/schemas/ngrok/ngrok-application-session/)
+- [ApplicationSessionList](https://apis.io/schemas/ngrok/ngrok-application-session-list/)
+- [ApplicationUser](https://apis.io/schemas/ngrok/ngrok-application-user/)
+- [ApplicationUserList](https://apis.io/schemas/ngrok/ngrok-application-user-list/)
+- [BotUser](https://apis.io/schemas/ngrok/ngrok-bot-user/)
+- [BotUserCreate](https://apis.io/schemas/ngrok/ngrok-bot-user-create/)
+- [BotUserList](https://apis.io/schemas/ngrok/ngrok-bot-user-list/)
+- [BotUserUpdate](https://apis.io/schemas/ngrok/ngrok-bot-user-update/)
+- [CertificateAuthority](https://apis.io/schemas/ngrok/ngrok-certificate-authority/)
+- [CertificateAuthorityCreate](https://apis.io/schemas/ngrok/ngrok-certificate-authority-create/)
+- [CertificateAuthorityList](https://apis.io/schemas/ngrok/ngrok-certificate-authority-list/)
+- [CertificateAuthorityUpdate](https://apis.io/schemas/ngrok/ngrok-certificate-authority-update/)
+- [EdgeBackendReplace](https://apis.io/schemas/ngrok/ngrok-edge-backend-replace/)
+- [EdgeIPRestrictionReplace](https://apis.io/schemas/ngrok/ngrok-edge-iprestriction-replace/)
+- [EdgeMutualTLSReplace](https://apis.io/schemas/ngrok/ngrok-edge-mutual-tlsreplace/)
+- [EdgeRouteBackendReplace](https://apis.io/schemas/ngrok/ngrok-edge-route-backend-replace/)
+- …and 135 more published on APIs.io
 
 #### JSON-LD (1)
 
